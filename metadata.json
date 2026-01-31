@@ -1,0 +1,7 @@
+{
+  "name": "Little Explorers English Plan",
+  "description": "An interactive English learning application for children aged 2-5, featuring themed modules, visual flashcards, and AI-powered text-to-speech for pronunciation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
